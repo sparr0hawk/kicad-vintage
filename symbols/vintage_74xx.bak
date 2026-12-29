@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at -2.54 27.305 0)
 			(show_name no)
 			(do_not_autoplace no)
