@@ -8,7 +8,7 @@
 	(property "Reference" "C13"
 		(at 1.25 -4.4 180)
 		(layer "F.SilkS")
-		(uuid "e6dda29e-4392-4b67-b824-dde6c68f65e1")
+		(uuid "cbb1562f-3435-4cd7-a112-327f189968c2")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" ".1UF"
 		(at 1.25 4.4 180)
 		(layer "F.Fab")
-		(uuid "02a4fd3a-b9a2-4261-af8e-cfc1abd19a04")
+		(uuid "b4110571-9655-45a7-8c40-5dca18920035")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "38b85a54-d99b-4f7b-b6ba-9ff6c8a6d5f8")
+		(uuid "968b7214-3e79-4146-863b-56a894afb6c8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ba14a84d-57cc-4ab8-bb3f-ffd601f93f68")
+		(uuid "798c6527-8c7c-4ddb-a462-53560da176d0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55,37 +55,37 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
-		(center 1.5875 0)
-		(end 3.7875 0)
+		(center 2.5 0)
+		(end 4.75 0)
 		(stroke
 			(width 0.12)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "c3736ace-5ed2-4e8b-a98c-26eeed4abdba")
+		(uuid "7fde055e-806a-4af2-af03-7100476a5b44")
 	)
 	(fp_circle
-		(center 1.5875 0)
-		(end 3.9375 0)
+		(center 2.5 0)
+		(end 4.85 0)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "0f30b3ba-e356-4d0c-992b-b9e8795976f6")
+		(uuid "b487aa83-1cb9-416c-9790-8be68c418918")
 	)
 	(fp_circle
-		(center 1.5875 0)
-		(end 3.7875 0)
+		(center 2.5 0)
+		(end 4.75 0)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "742d3ded-dd0f-48f8-83fe-df5d68c85646")
+		(uuid "e12dda76-1184-4ff4-91d0-2f5e924db72a")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -93,15 +93,15 @@
 		(drill 0.762)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "a70fafed-99e2-4540-8769-0b364a1d1e93")
+		(uuid "5bb7f5bb-d757-4df4-b2a4-79690dd24a90")
 	)
 	(pad "2" thru_hole circle
-		(at 3.175 0)
+		(at 5 0)
 		(size 1.778 1.778)
 		(drill 0.762)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "a2307b44-a797-4b61-9d5c-fbaf4ff20588")
+		(uuid "521070e3-4bf4-4647-8a6c-3b069f015971")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Radial_D6.3mm_H11.0mm_P2.50mm.step"
